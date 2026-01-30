@@ -1,0 +1,23 @@
+#include <iostream>
+
+int main(){
+
+    std::cout << " ========================================\n";
+    std::cout << " ======Calculate your age application===\n";
+    std::cout << " =========================================\n";
+    float age; std::cin >>age;
+    float months = age*12;
+    float days = age * 365.25;
+    float weeks = days/7;
+    float hours = days *24;
+    float minutes = hours * 60;
+    double seconds = minutes * 60;
+
+    std::cout << "You 've lived " << age << " years" << std::endl;
+    std::cout << "You 've lived " << months << " months" << std::endl;
+    std::cout << "which is equal to " << weeks << "weeks" << std::endl;
+    std::cout << "which is equal to " << days << "days" << std::endl;
+    std::cout << "which is equal to " << hours << "hours" << std::endl;
+    std::cout << "which is equal to " << minutes << "minutes" << std::endl;
+    std::cout << "which is equal to " << seconds << "seconds" << std::endl;
+    }
